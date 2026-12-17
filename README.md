@@ -6,6 +6,17 @@ I build software and computational systems for data-intensive, autonomous, secur
 
 ---
 
+## Certifications
+
+**PCEP™ – Certified Entry-Level Python Programmer (PCEP-30-02)**  
+Python Institute (OpenEDG) · Issued December 2026 · No expiration
+
+Certifies foundational Python programming, including data types, control flow, functions, collections, and exception handling.
+
+[Verify credential on Credly](https://www.credly.com/badges/346998e3-a3b8-463b-9e31-b92fb4548448/linked_in_profile)
+
+---
+
 ## Featured Software
 
 ### AutomatedPentestDashboard
